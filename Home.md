@@ -12,7 +12,7 @@ To kill Azazel, at first,  Mike will have to talk to the Butcher, to get a piece
 
 [NPC's](NPC's)
 
-[Objects]
+[Objects](Objects)
 
-[Map]
+[Map](Map)
 
